@@ -49,6 +49,7 @@ if __name__ == '__main__':
 
     b1 = "ed6wwkhCd5RJr5Ss1NP6Z60u-Zf4hX1dBAqfbc-5Tccq1a3YUQBonhu6n-3B1ah6qTv52byPYVsBBssgyb9KzHiWvN9dEWzbS7SK6d3I"
     b2 = "b8C2wRwAaJROrois0dPqbOws-tHzkmkSBBOZJMisAtl_2rONTxJ2klW6zeveyf5s7Cz_w-mBYRIUD4o9hrlDymGWtdhREg=="
+    b3 = "bN-szl0OJIhPsoLgksLnZr5t-dr-gX9ZVwWKIMPrQMhm1bDDRUJ3jkmriPWSx-ZuoCi81PONa10FF8s61KJWzCrCrcRfCSSIWrSB"
     
     v = input('Command:')
     
